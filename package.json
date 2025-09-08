@@ -1,5 +1,5 @@
 {
-  "name": "backend-port-folio-ejs-",
+  "name": "backend-port-folio-ejs",
   "version": "1.0.0",
   "description": "Backend portfolio with SQLite database and EJS",
   "main": "index.js",
@@ -11,6 +11,7 @@
   "author": "Mariam Kelani",
   "license": "ISC",
   "dependencies": {
+    "ejs": "^3.1.10",
     "express": "^5.1.0",
     "nodemon": "^3.1.10"
   }
