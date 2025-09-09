@@ -8,12 +8,14 @@
   </head>
   <body>
     <header>
-      <h1><a href="/">Golden Posting App</a></h1>
+      <h3><a href="/">Welcome to Golden Posting App</a></h3>
       <nav><a href="/login">Log In</a></nav>
     </header>
     <main>
       <form action="/register" method="POST">
+        <!--fieldset tag is used to group form input together-->
         <fieldset>
+          <!--the title of the form element-->
           <legend>Create an account</legend>
           <label for="username"><small>Username</small></label>
           <input type="text" id="username" name="username" autocomplete="off" />
@@ -24,7 +26,8 @@
             id="password"
             name="password"
             autocomplete="off"
-          /><br />
+          />
+          <br />
           <button>Sign Up</button>
         </fieldset>
       </form>
